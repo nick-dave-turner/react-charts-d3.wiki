@@ -1,5 +1,3 @@
-# Future Developments
-
 ## Charts:
 - Pie / Doughnut Chart
 - Packed Bubble Chart (Petri-dish style)
