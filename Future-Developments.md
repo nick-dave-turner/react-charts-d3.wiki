@@ -8,3 +8,4 @@
 - Tooltips
 - Hover States
 - Full test coverage
+- Chart Brushing (scrolling)
